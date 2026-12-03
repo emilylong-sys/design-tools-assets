@@ -22,6 +22,17 @@ spotlights/                 Subject Spotlight Builder
 Other tools can get their own top-level folder (for example `posters/`)
 alongside `spotlights/`.
 
+## Finding a spotlight's design files in Drive
+
+`spotlights/index.json` lists every Subject Spotlight by uni, with a link to
+its **Design assets > Titles > Assets** folder in Google Drive (SVG = title
+graphic, Images = cover photos). The Spotlight Builder uses it for its
+"Open design assets folder" button. It was made by reading folder names only;
+nothing in Drive was changed.
+
+When a new spotlight is set up in Drive, add an entry to the uni's
+`spotlights` list (copy an existing one and change the subject and link).
+
 ## Adding a new spotlight
 
 1. On GitHub, open `spotlights/`, then the uni's folder. If the uni is new,
